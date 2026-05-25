@@ -108,10 +108,4 @@ Frontend can be deployed on Vercel using `frontend` as the project root. Backend
 
 This project is licensed under the MIT License. See [LICENSE](./LICENSE) for details.
 
-## Author
-
-Created by YOUR_NAME  
-GitHub: https://github.com/YOUR_GITHUB_USERNAME  
-Portfolio: YOUR_PORTFOLIO_LINK  
-LinkedIn: YOUR_LINKEDIN
 
